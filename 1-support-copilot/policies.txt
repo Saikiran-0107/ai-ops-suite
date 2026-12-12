@@ -1,0 +1,5 @@
+REFUND & ESCALATION RULES:
+- Standard refunds under $100 within 30 days of purchase can be approved immediately.
+- Refunds over $100 or past 30 days MUST be escalated to a Tier-2 Billing Supervisor.
+- If a customer threatens legal action, chargebacks, or uses abusive language, mark Priority as URGENT and escalate immediately.
+- Standard response SLA is 24 hours; VIP/Enterprise accounts get a 4-hour SLA.
